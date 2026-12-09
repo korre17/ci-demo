@@ -5,7 +5,7 @@ function applyDiscount(total) {
   if (total < 0) {
     throw new RangeError('total must be >= 0');
   }
-  return total >= 1000 ? total * 0.9 : total;
+  return total > 1000 ? total * 0.9 : total;
 }
 
 module.exports = { applyDiscount };
