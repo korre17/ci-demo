@@ -8,4 +8,4 @@ function applyDiscount(total) {
   return total >= 1000 ? total * 0.9 : total;
 }
 
-module.exports = { applyDiscount };// TODO: remove me (learning revert)
+module.exports = { applyDiscount };
